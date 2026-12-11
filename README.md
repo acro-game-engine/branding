@@ -2,6 +2,9 @@
 
 The official Acro logo, app icon, colors and social images, with the scripts that make them.
 
+**Writing about Acro?** [GUIDELINES.md](GUIDELINES.md) covers how to name, describe, credit and cite
+Acro and its parts. [TRADEMARKS.md](TRADEMARKS.md) says how the name and logo may be used.
+
 <p>
   <img src="logo/png/acro-lockup-dark-bg.png" width="420" alt="Acro lockup on dark">
   <img src="logo/png/acro-lockup-light-bg.png" width="420" alt="Acro lockup on light">
@@ -36,6 +39,7 @@ no font. In the full-color lockup the final **o** is cyan.
 | `social/og-image.jpg` | 1200×600 Open Graph image for acrogame.dev. |
 | `marketing/` | Website imagery: the editor screenshot (3200×1800), the weather and time-of-day shots and the world map. |
 | `fonts/inter/` | Inter, the brand typeface: variable, static and web versions, with its OFL license. |
+| `GUIDELINES.md` | Naming, descriptions, claims, voice, credits and citation. |
 | `explorations/` | The logo concepts and color schemes that led to the mark. Not for use. |
 
 ### Using the mark

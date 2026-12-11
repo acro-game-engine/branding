@@ -26,7 +26,8 @@ ask first.
   place.
 
 When you show the logo, use the files in this repository as they are, and follow the "Using the
-mark" rules in [README.md](README.md). Don't stretch, recolor, redraw or animate the logo, and don't
+mark" rules in [README.md](README.md). [GUIDELINES.md](GUIDELINES.md) has ready-made credit text,
+a badge and a citation. Don't stretch, recolor, redraw or animate the logo, and don't
 combine it with other marks.
 
 ## You need written permission to
