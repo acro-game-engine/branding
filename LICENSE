@@ -1,0 +1,38 @@
+Acro branding
+Copyright (c) 2026 The Acro Authors
+
+This repository holds material under three different terms. The folder decides which apply.
+
+1. Brand assets: all rights reserved
+   logo/, app-icon/, social/, marketing/, explorations/
+
+   Copyright (c) 2026 The Acro Authors. All rights reserved.
+
+   "Acro", the Acro logo (the split A mark), the "acro" wordmark and the Acro app icon are
+   trademarks of The Acro Authors. No license to these files, names or marks is granted under
+   copyright or trademark law except as set out in TRADEMARKS.md. In particular, the Mozilla
+   Public License that covers the Acro engine, the editor and the scripts in this repository does
+   not cover them (MPL 2.0, section 2.3(c)).
+
+   The images in marketing/ are renders and screenshots of Acro. Third-party material that
+   appears in them is listed in NOTICE.md.
+
+2. Font: SIL Open Font License 1.1
+   fonts/inter/
+
+   Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter).
+   Licensed under the SIL Open Font License, Version 1.1; the full text is in
+   fonts/inter/LICENSE.txt (a copy is in LICENSES/OFL-1.1-Inter.txt). "Inter" is used here as a
+   name only; the font is not modified.
+
+3. Code and color definitions: Mozilla Public License 2.0
+   scripts/, colors/
+
+   Copyright (c) 2026 The Acro Authors. Licensed under the Mozilla Public License, Version 2.0;
+   the full text is in LICENSES/MPL-2.0.txt, or at https://mozilla.org/MPL/2.0/.
+   This license covers the code and the palette files themselves. It does not give any right to
+   the Acro marks, even where the code draws them (see section 1).
+
+Files not listed above (README.md, LICENSE, TRADEMARKS.md, NOTICE.md, .gitignore) are
+Copyright (c) 2026 The Acro Authors, all rights reserved; they may be quoted to describe Acro or
+its brand rules.

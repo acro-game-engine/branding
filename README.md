@@ -100,7 +100,15 @@ changes, update `EditorAppIcon.swift` in the editor too: it draws the icon in co
 
 ## License
 
-The Acro name, logo and icon identify the official project. They are not covered by the engine's
-MPL 2.0 license. You may use them unmodified to refer to Acro, for example in articles, tutorials,
-"made with Acro" credits and links. Don't use them in a way that suggests endorsement, or as the
-name or logo of another product.
+Different parts have different terms. [LICENSE](LICENSE) has the details:
+
+| Folder | Terms |
+| --- | --- |
+| `logo/`, `app-icon/`, `social/`, `marketing/`, `explorations/` | © 2026 The Acro Authors, all rights reserved. Use is allowed by the [trademark policy](TRADEMARKS.md). |
+| `fonts/inter/` | Inter, [SIL Open Font License 1.1](fonts/inter/LICENSE.txt). |
+| `scripts/`, `colors/` | [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt), like the engine. |
+
+The engine's MPL license does not cover the Acro name, logo or icon. [TRADEMARKS.md](TRADEMARKS.md)
+says how others may use them. For example, "made with Acro" credits and articles about Acro need no
+permission, but product names and merchandise do. Third-party material is listed in
+[NOTICE.md](NOTICE.md).

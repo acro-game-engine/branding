@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 The Acro Authors. The Acro marks drawn here are not covered: see TRADEMARKS.md.
 # Writes the official Acro logo SVGs into logo/svg/. Usage: python3 scripts/generate.py
 #
 # The mark is the "Apex Split" A in the Arcade palette: a yellow lit half and a cyan shadow half,
