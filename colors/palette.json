@@ -1,0 +1,26 @@
+{
+  "name": "Acro Arcade",
+  "brand": {
+    "yellow":  { "hex": "#FFE14D", "use": "Lit (left) half of the A" },
+    "cyan":    { "hex": "#22C7F0", "use": "Shadow (right) half of the A; links and highlights" },
+    "magenta": { "hex": "#FF3E8A", "use": "Accent only, sparingly" }
+  },
+  "neutral": {
+    "ink":         { "hex": "#111111", "use": "Mark and text on light backgrounds" },
+    "white":       { "hex": "#FFFFFF", "use": "Wordmark and text on dark backgrounds" },
+    "tile-top":    { "hex": "#1E1E28", "use": "App-icon tile gradient, top" },
+    "tile-bottom": { "hex": "#0A0A0F", "use": "App-icon tile gradient, bottom; dark backgrounds" },
+    "glow":        { "hex": "#3A3A55", "use": "Glow behind the A on the tile (45% opacity)" },
+    "rim":         { "hex": "#4A4A66", "use": "Tile rim (35% opacity)" }
+  },
+  "website": {
+    "bg":     { "hex": "#14141C" },
+    "bg2":    { "hex": "#1B1B26" },
+    "line":   { "hex": "#2A2A3A" },
+    "text":   { "hex": "#E9E9F1" },
+    "dim":    { "hex": "#9A9AB0" },
+    "yellow": { "hex": "#FCD94A" },
+    "cyan":   { "hex": "#24C6EE" },
+    "red":    { "hex": "#E0475A" }
+  }
+}

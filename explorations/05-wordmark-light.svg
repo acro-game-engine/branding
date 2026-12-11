@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect width="1200" height="400" fill="#FFFFFF"/>
+
+<g transform="translate(30 70) scale(0.5)">
+<mask id="aCut2"><rect width="512" height="512" fill="white"/><polygon points="256,232 290,300 222,300" fill="black"/><polygon points="197,350 315,350 351,421 161,421" fill="black"/></mask>
+<g mask="url(#aCut2)"><polygon points="256,92 92,420 256,420" fill="#FFC15E"/><polygon points="256,92 256,420 420,420" fill="#C9502E"/></g>
+</g>
+<text x="300" y="272" font-family="Avenir Next, Futura, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="200" letter-spacing="-6" fill="#1C2444">acro</text>
+<text x="306" y="330" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="34" letter-spacing="10" fill="#F2803A">GAME ENGINE</text>
+</svg>

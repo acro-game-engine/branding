@@ -1,0 +1,25 @@
+/* Acro brand colors. See README.md for usage. */
+:root {
+  /* Brand */
+  --acro-yellow: #FFE14D;   /* lit half of the A */
+  --acro-cyan: #22C7F0;     /* shadow half of the A */
+  --acro-magenta: #FF3E8A;  /* accent, sparingly */
+
+  /* Neutrals */
+  --acro-ink: #111111;
+  --acro-white: #FFFFFF;
+  --acro-tile-top: #1E1E28;
+  --acro-tile-bottom: #0A0A0F;
+  --acro-glow: #3A3A55;
+  --acro-rim: #4A4A66;
+
+  /* acrogame.dev UI */
+  --acro-web-bg: #14141C;
+  --acro-web-bg2: #1B1B26;
+  --acro-web-line: #2A2A3A;
+  --acro-web-text: #E9E9F1;
+  --acro-web-dim: #9A9AB0;
+  --acro-web-red: #E0475A;
+  --acro-font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  --acro-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
