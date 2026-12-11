@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Copyright (c) 2026 The Acro Authors. The Acro marks drawn here are not covered: see TRADEMARKS.md.
+// Copyright (c) 2026 The Acro Team. The Acro marks drawn here are not covered: see TRADEMARKS.md.
 // Renders logo/svg/*.svg to PNGs, and builds app-icon/acro.icns and app-icon/favicon.ico.
 // Needs Playwright with Chromium. Either `npm i playwright` here, or point PLAYWRIGHT_DIR at a folder
 // whose node_modules has it: PLAYWRIGHT_DIR=~/.acro-webtools node scripts/render.mjs

@@ -108,7 +108,7 @@ Different parts have different terms. [LICENSE](LICENSE) has the details:
 
 | Folder | Terms |
 | --- | --- |
-| `logo/`, `app-icon/`, `social/`, `marketing/`, `explorations/` | © 2026 The Acro Authors, all rights reserved. Use is allowed by the [trademark policy](TRADEMARKS.md). |
+| `logo/`, `app-icon/`, `social/`, `marketing/`, `explorations/` | © 2026 The Acro Team, all rights reserved. Use is allowed by the [trademark policy](TRADEMARKS.md). |
 | `fonts/inter/` | Inter, [SIL Open Font License 1.1](fonts/inter/LICENSE.txt). |
 | `scripts/`, `colors/` | [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt), like the engine. |
 

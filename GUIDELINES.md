@@ -15,37 +15,37 @@ are in [README.md](README.md#using-the-mark). What others may do with the name a
 - Don't make it plural or a verb ("Acros", "acro-ing"). The possessive is fine: "Acro's renderer".
 - It's not an abbreviation. Don't expand it, and don't write "A.C.R.O.".
 - The first time Acro comes up in a piece, follow it with what it is:
-  "Acro, a 3D game engine and editor written in Swift". After that, "Acro" is enough.
+  "Acro, a 2D and 3D game engine and editor written in Swift". After that, "Acro" is enough.
 
 ## Describing Acro
 
 Use these as written, or shorten them. Don't add claims they don't make.
 
-**Tagline** (6 words):
-> 3D game engine and editor, written in Swift
+**Tagline** (9 words):
+> 2D and 3D game engine and editor, written in Swift
 
 **One sentence** (about 25 words):
-> Acro is an open-source 3D game engine and editor written in Swift: you write your game in plain
-> Swift, build worlds in the editor and reload code while it runs.
+> Acro is an open-source 2D and 3D game engine and editor written in Swift: you write your game in
+> plain Swift, build worlds in the editor and reload code while it runs.
 
 **Short** (about 50 words):
-> Acro is an open-source, cross-platform 3D game engine and editor written in Swift. Games are plain
-> Swift packages that render with Metal on macOS and Vulkan on Linux and Windows. The editor builds
-> scenes, models, terrain, effects, sound and music, and reloads game code in about a second without
-> stopping play.
+> Acro is an open-source, cross-platform 2D and 3D game engine and editor written in Swift. Games are
+> plain Swift packages that render with Metal on macOS and Vulkan on Linux and Windows. The editor
+> builds scenes, models, sprites, tilemaps, terrain, effects, sound and music, and reloads game code
+> in about a second without stopping play.
 
 **Long** (about 110 words, for press kits, store pages and "about" boxes):
-> Acro is an open-source 3D game engine and editor written in Swift. You write your game as an
+> Acro is an open-source 2D and 3D game engine and editor written in Swift. You write your game as an
 > ordinary Swift package: a script is a struct with an `update`, with no bindings or registration.
 > Save a file and the editor swaps in the new code in about a second while the game keeps running.
 >
 > The editor has a scene view, inspector and asset browser. Its builder tools let you make models,
-> terrain, skies, weather, effects, sounds, music and game data without leaving it. Acro renders
-> with Metal and Vulkan, with physically based materials, shadows, HDR post-processing and GPU
-> culling for big worlds. Every editor command is also an MCP tool, so an AI agent can work in the
+> pixel sprites, tilemaps, terrain, skies, weather, effects, sounds, music and game data without
+> leaving it. Acro renders with Metal and Vulkan, with physically based materials, shadows, HDR
+> post-processing and GPU culling for big worlds, and has 2D and 3D physics. Every editor command is also an MCP tool, so an AI agent can work in the
 > editor too. Acro is licensed under the MPL 2.0.
 
-**Keywords** for listings and search: game engine, game editor, Swift, 3D, open source, Metal,
+**Keywords** for listings and search: game engine, game editor, Swift, 2D, 3D, pixel art, tilemaps, open source, Metal,
 Vulkan, macOS, Linux, Windows, hot reload, ECS, MCP.
 
 ## Names of the parts
@@ -63,7 +63,7 @@ names keep their exact spelling and go in `code` font.
 | **builders**, **the builder tools** | plugins, modules, add-ons | The content tools inside the editor. |
 | **the samples** | the examples repo | The Demo, SampleGame and Orbfall. |
 | **acro-game-engine** | Acro Game Engine (as a company or team name) | The GitHub organization. Written in lowercase with hyphens, like a URL. |
-| **The Acro Authors** | Acro Inc., the Acro team (in legal text) | The copyright and trademark holder. "The Acro team" is fine in casual writing. |
+| **the Acro Team** | Acro Inc., the Acro Authors, the Acro devs | The people who make Acro, and the copyright and trademark holder. In legal text and credits: "The Acro Team". |
 
 ### Builders
 
@@ -107,6 +107,7 @@ Say only what's true of the current release, and say it plainly.
 | Topic | Say | Don't say |
 | --- | --- | --- |
 | License | "open source under the Mozilla Public License 2.0 (MPL 2.0)"; "free to use in commercial and closed-source games" | "MIT", "public domain", "free forever", "no strings attached" |
+| 2D and 3D | "2D and 3D games": sprites, pixel art, tilemaps, 2D physics and 2D cameras, alongside full 3D | "3D-only", or 2D as an afterthought ("also does 2D") |
 | Language | "written in Swift"; "games are written in Swift" | "Swift-based scripting language", "uses Swift scripting". The game code *is* Swift. |
 | Graphics | "Metal on macOS, Vulkan on Linux and Windows" | "DirectX", "OpenGL", "console support" |
 | Platforms | "macOS and Linux". Add Windows as "Windows (configured, not yet tested)" until it has been tested. | "runs everywhere", "every platform" |
@@ -162,7 +163,7 @@ engine repository instead.
 Games and tools built with Acro are welcome to say so. This is never required.
 
 - **Credit text**: "Made with Acro" or "Built with Acro". In full credits:
-  "Made with Acro (acrogame.dev), © The Acro Authors, MPL 2.0".
+  "Made with Acro (acrogame.dev), © The Acro Team, MPL 2.0".
 - **Logo**: use `logo/svg/acro-lockup-dark.svg` or `acro-lockup-light.svg`, or the mark alone, at
   the sizes and with the clear space in [README.md](README.md#using-the-mark). Don't put it in
   your game's own logo.
@@ -179,13 +180,13 @@ Games and tools built with Acro are welcome to say so. This is never required.
 
 In papers, talks and reports, cite the release you used:
 
-> The Acro Authors. *Acro: 3D game engine and editor, written in Swift*. Version 1.0.0, 2026.
+> The Acro Team. *Acro: 2D and 3D game engine and editor, written in Swift*. Version 1.0.0, 2026.
 > https://github.com/acro-game-engine/engine
 
 ```bibtex
 @software{acro,
-  author  = {{The Acro Authors}},
-  title   = {Acro: 3D game engine and editor, written in Swift},
+  author  = {{The Acro Team}},
+  title   = {Acro: 2D and 3D game engine and editor, written in Swift},
   version = {1.0.0},
   year    = {2026},
   url     = {https://github.com/acro-game-engine/engine},

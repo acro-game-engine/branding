@@ -1,7 +1,7 @@
 # Acro trademark policy
 
 "Acro", the Acro logo (the split A mark), the "acro" wordmark and the Acro app icon (together,
-"the Acro marks") are trademarks of The Acro Authors. The marks tell people what the official
+"the Acro marks") are trademarks of The Acro Team. The marks tell people what the official
 Acro project is and what comes from it.
 
 Acro's code is open source under the Mozilla Public License 2.0. That license covers the code, not
@@ -35,7 +35,7 @@ combine it with other marks.
 - Use the marks in the name of your own product, company, service, domain, app, package or
   repository, for example "AcroStudio", "Acro Pro" or "acro-cloud". "for Acro" or "with Acro"
   after your own name, as in "TileKit for Acro", is fine without asking.
-- Use the marks in a way that suggests The Acro Authors made, sponsor, endorse or certify your
+- Use the marks in a way that suggests the Acro Team made, sponsor, endorse or certify your
   product, service, event or course when they don't.
 - Sell, or give away as promotion, merchandise with the marks (shirts, stickers, mugs).
 - Hold an event, conference or competition with "Acro" in its official name.
@@ -63,5 +63,5 @@ welcome and never required.
 To ask for permission or to report misuse, open an issue in the
 [acro-game-engine](https://github.com/acro-game-engine) GitHub organization.
 
-The Acro Authors may change this policy. Uses allowed under an earlier version may continue as
+The Acro Team may change this policy. Uses allowed under an earlier version may continue as
 they were.

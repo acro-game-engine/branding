@@ -23,4 +23,4 @@ Everything else in them (scenes, terrain, sky, weather, materials, UI) was made 
 
 ## Logo explorations
 
-`explorations/` contains only original work by The Acro Authors.
+`explorations/` contains only original work by The Acro Team.
