@@ -35,6 +35,7 @@ no font. In the full-color lockup the final **o** is cyan.
 | `social/github-social-preview.png` | 1280×640 GitHub repository social preview (from the engine repo's `docs/images/`). |
 | `social/og-image.jpg` | 1200×600 Open Graph image for acrogame.dev. |
 | `marketing/` | Website imagery: the editor screenshot (3200×1800), the weather and time-of-day shots and the world map. |
+| `fonts/inter/` | Inter, the brand typeface: variable, static and web versions, with its OFL license. |
 | `explorations/` | The logo concepts and color schemes that led to the mark. Not for use. |
 
 ### Using the mark
@@ -68,9 +69,24 @@ values above are the canonical ones, used by the editor icon and these files.
 
 ## Type
 
-The site uses the system UI font (`-apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto,
-sans-serif`) for text and `ui-monospace, "SF Mono", Menlo, Consolas, monospace` for code and labels.
-The logo uses no font.
+The brand typeface is **[Inter](https://rsms.me/inter/)** 4.1 by Rasmus Andersson. It is also the
+engine's UI font (`EngineCore/Fonts/Inter-Regular.ttf`, byte-identical to the copy here). Inter is
+under the SIL Open Font License 1.1 (`fonts/inter/LICENSE.txt`), so it can be shipped and embedded
+freely. Keep the license file with it.
+
+| Folder | Use |
+| --- | --- |
+| `fonts/inter/InterVariable.ttf`, `InterVariable-Italic.ttf` | Install these on a desktop: every weight from 100 to 900 in two files. |
+| `fonts/inter/static/` | Static TTFs, one per weight, for apps that don't support variable fonts. `InterDisplay-*` is the tighter cut for big headlines. |
+| `fonts/inter/web/` | WOFF2 files and `inter.css` with the `@font-face` rules. |
+
+- Headings use Inter SemiBold or Bold. Large titles use Inter Display. Body text uses Inter Regular.
+- For code and labels, use the system monospace: `ui-monospace, "SF Mono", Menlo, Consolas, monospace`.
+- The logo uses no font. Its wordmark is drawn, so never retype "acro" in Inter in its place.
+
+acrogame.dev lists Inter in its font stack but does not load it yet, so on a Mac it shows San
+Francisco. To make the site match, serve `fonts/inter/web/` and put `InterVariable` first in the
+stack.
 
 ## Rebuilding
 

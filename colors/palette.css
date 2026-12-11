@@ -20,6 +20,6 @@
   --acro-web-text: #E9E9F1;
   --acro-web-dim: #9A9AB0;
   --acro-web-red: #E0475A;
-  --acro-font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  --acro-font-sans: "InterVariable", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --acro-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
