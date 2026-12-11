@@ -110,7 +110,7 @@ Say only what's true of the current release, and say it plainly.
 | 2D and 3D | "2D and 3D games": sprites, pixel art, tilemaps, 2D physics and 2D cameras, alongside full 3D | "3D-only", or 2D as an afterthought ("also does 2D") |
 | Language | "written in Swift"; "games are written in Swift" | "Swift-based scripting language", "uses Swift scripting". The game code *is* Swift. |
 | Graphics | "Metal on macOS, Vulkan on Linux and Windows" | "DirectX", "OpenGL", "console support" |
-| Platforms | "macOS and Linux". Add Windows as "Windows (configured, not yet tested)" until it has been tested. | "runs everywhere", "every platform" |
+| Platforms | "macOS, Linux and Windows" | "runs everywhere", "every platform", "mobile", "consoles" |
 | Web | "export to the browser (WebGPU, with a WebGL 2 fallback), in preview" | "full web support" |
 | Hot reload | "reloads game code in about a second, while the game keeps running" | "instant", "zero-downtime" |
 | AI | "every editor command is an MCP tool an AI agent can call" | "AI-powered", "AI makes your game", "built with AI" |
@@ -213,7 +213,7 @@ Before publishing anything about Acro:
 
 - [ ] "Acro" is spelled with a capital A and the rest lowercase, and the first mention says what it is.
 - [ ] Part names follow the tables above: the editor, the Mesh Builder, `GameRunner`, SampleGame.
-- [ ] Every claim is true of the current release. Windows and web are qualified. Every number has
+- [ ] Every claim is true of the current release. Web export is called a preview. Every number has
       a source.
 - [ ] There are no hype words or unprovable superlatives.
 - [ ] The links point to the canonical addresses.
